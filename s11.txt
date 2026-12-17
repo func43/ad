@@ -1,0 +1,73 @@
+1.
+
+import RPi.GPIO as GPIO
+import time
+
+led = 18
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(led, GPIO.OUT)
+
+GPIO.output(led, True)
+
+time.sleep(5)
+
+GPIO.output(led, False)
+
+GPIO.cleanup()
+
+2.
+
+import RPi.GPIO as GPIO
+
+sw1 = 17
+sw2 = 27
+led1 = 18
+led2 = 22
+
+GPIO.setmode(GPIO.BCM)
+
+GPIO.setup(sw1, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)
+GPIO.setup(sw2, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)
+
+GPIO.setup(led1, GPIO.OUT)
+GPIO.setup(led2, GPIO.OUT)
+
+while True:
+    if GPIO.input(sw1) == 1:
+        GPIO.output(led1, 1)
+    else:
+        GPIO.output(led1, 0)
+
+    if GPIO.input(sw2) == 1:
+        GPIO.output(led2, 1)
+    else:
+        GPIO.output(led2, 0)
+
+
+3.
+
+import RPi.GPIO as GPIO
+import time
+
+led = 18
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(led, GPIO.OUT)
+
+file = open("time.txt", "r")
+
+on_time = int(file.readline())
+off_time = int(file.readline())
+
+file.close()
+
+while True:
+    GPIO.output(led, 1)
+    time.sleep(on_time)
+
+    GPIO.output(led, 0)
+    time.sleep(off_time)
+
+
+    

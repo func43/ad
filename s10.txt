@@ -1,0 +1,39 @@
+1.
+
+name = input("Enter your name: ")
+n = int(input("Enter number: "))
+
+for i in range(n):
+    print(name)
+
+
+2.
+
+try:
+    a = int(input("Enter first number: "))
+    b = int(input("Enter second number: "))
+
+    print("Division =", a / b)
+
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+
+
+3.
+
+import time
+
+for i in range(10):
+    print(time.strftime("%H:%M:%S"))
+    time.sleep(10)
+
+
+4.
+
+file = open("test.txt", "r")
+
+for line in file:
+    words = line.split()
+    print("Word count =", len(words))
+
+file.close()

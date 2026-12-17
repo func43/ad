@@ -1,0 +1,20 @@
+Command	Use	Example
+ls	List files and folders	ls
+cd	Change directory	cd Desktop
+touch	Create a file	touch file.txt
+mv	Move or rename file	mv a.txt b.txt
+rm	Delete a file	rm file.txt
+man	Show command manual	man ls
+mkdir	Create directory	mkdir test
+rmdir	Remove empty directory	rmdir test
+tar	Create archive	tar -cvf data.tar test
+gzip	Compress file	gzip file.txt
+cat	Display file content	cat file.txt
+more	View file page by page	more file.txt
+less	View file content	less file.txt
+ps	Show running processes	ps
+sudo	Run as administrator	sudo apt update
+cron	Schedule tasks	crontab -e
+chown	Change file owner	sudo chown pi file.txt
+chgrp	Change file group	sudo chgrp users file.txt
+ping	Check network connection	ping google.com

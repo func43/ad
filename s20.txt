@@ -1,0 +1,49 @@
+1.
+
+name = input("Enter your name: ")
+print("Hello", name)
+
+2.
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("Sum =", a + b)
+print("Difference =", a - b)
+print("Product =", a * b)
+print("Division =", a / b)
+
+3.
+
+s = input("Enter a string: ")
+
+print("Word count =", len(s.split()))
+print("Character count =", len(s))
+
+4.
+
+import math
+
+shape = input("Enter shape: ")
+
+if shape == "rectangle":
+    l = float(input("Enter length: "))
+    b = float(input("Enter breadth: "))
+    area = l * b
+
+elif shape == "triangle":
+    b = float(input("Enter base: "))
+    h = float(input("Enter height: "))
+    area = 0.5 * b * h
+
+elif shape == "circle":
+    r = float(input("Enter radius: "))
+    area = math.pi * r * r
+
+else:
+    area = 0
+    print("Invalid shape")
+
+if area != 0:
+    print("Area =", area)
+
